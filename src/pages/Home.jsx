@@ -1,34 +1,34 @@
-import AboutSection from "../components/AboutSection";
-import ContactSection from "../components/ContactSection";
-import Footer from "../components/Footer";
-import HeroSection from "../components/heroSection";
-import Navbar from "../components/Navbar";
-import ProjectsSection from "../components/ProjectsSection";
-import SkillsSection from "../components/SkillsSection";
-import StarBackground from "../components/StarBackground";
-import ThemeToggle from "../components/ThemeToggle";
+import Hero from "../components/Hero";
+import Marquee from "../components/Marquee";
+import About from "../components/About";
+import Experience from "../components/Experience";
+import Education from "../components/Education";
+import Skills from "../components/Skills";
+import Process from "../components/Process";
+import FeaturedWork from "../components/FeaturedWork";
+import CtaBanner from "../components/CtaBanner";
 
-export const Home = () => {
+const TICKER_ITEMS = [
+  "UI/UX DESIGN",
+  "WEB DEVELOPMENT",
+  "GRAPHIC DESIGN",
+  "AVAILABLE FOR FREELANCE",
+];
+
+const Home = () => {
   return (
-    <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
-      {/* Theme Toggle */}
-      <ThemeToggle />
-      {/* Background Effects */}
-      <StarBackground />
-
-      {/* Navbar */}
-      <Navbar />
-      {/* Main Content */}
-      <main>
-        <HeroSection />
-        <AboutSection />
-        <SkillsSection />
-        <ProjectsSection />
-        <ContactSection />
-      </main>
-
-      {/* Footer */}
-      <Footer />
-    </div>
+    <>
+      <Hero />
+      <Marquee items={TICKER_ITEMS} />
+      <About />
+      <Experience />
+      <Education />
+      <Skills />
+      <Process />
+      <FeaturedWork />
+      <CtaBanner />
+    </>
   );
 };
+
+export default Home;

@@ -1,8 +1,11 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Toaster } from "./components/ui/toaster";
-import { Home } from "./pages/Home";
-import { NotFound } from "./pages/NotFound";
-
+import Layout from "./layouts/Layout";
+import Home from "./pages/Home";
+import Work from "./pages/Work";
+import ProjectDetail from "./pages/ProjectDetail";
+import Contact from "./pages/Contact";
+import NotFound from "./pages/NotFound";
 
 function App() {
   return (
@@ -10,8 +13,13 @@ function App() {
       <Toaster />
       <BrowserRouter>
         <Routes>
-          <Route index element={<Home />} />
-          <Route path="*" element={<NotFound />} />
+          <Route element={<Layout />}>
+            <Route index element={<Home />} />
+            <Route path="work" element={<Work />} />
+            <Route path="work/:id" element={<ProjectDetail />} />
+            <Route path="contact" element={<Contact />} />
+            <Route path="*" element={<NotFound />} />
+          </Route>
         </Routes>
       </BrowserRouter>
     </>

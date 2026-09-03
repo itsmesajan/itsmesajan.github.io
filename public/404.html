@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sajan Maharjan</title>
+    <!-- GitHub Pages has no server-side rewrites, so a direct hit on /work or /contact
+         404s here. Stash the real path and redirect to / so the SPA router can take over. -->
+    <script>
+      sessionStorage.redirect = location.href;
+      location.replace(
+        location.pathname === "/" ? "/" : location.origin + "/"
+      );
+    </script>
+  </head>
+  <body></body>
+</html>

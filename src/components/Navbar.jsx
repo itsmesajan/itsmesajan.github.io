@@ -1,97 +1,111 @@
-import React, { useEffect, useState } from 'react'
-import { Menu, X } from 'lucide-react';
-import Logo from '../assets/logo.png';
-import { cn } from '../lib/utils';
+import { useEffect, useState } from "react";
+import { Link, NavLink } from "react-router-dom";
+import { Menu, X } from "lucide-react";
+import { cn } from "../lib/utils";
+import ThemeToggle from "./ThemeToggle";
+import ScrambleText from "./ScrambleText";
+import Logo from "../assets/Logo.png";
 
 const navItems = [
-  { name: "Home", href: "#hero" },
-  { name: "About", href: "#about" },
-  { name: "Skills", href: "#skills" },
-  { name: "Projects", href: "#projects" },
-  { name: "Contact", href: "#contact" },
+  { name: "Home", href: "/" },
+  { name: "Work", href: "/work" },
+  { name: "Contact", href: "/contact" },
 ];
 
 const Navbar = () => {
-
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.screenY > 10);
-    };
-
+    const handleScroll = () => setIsScrolled(window.scrollY > 10);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = isMenuOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isMenuOpen]);
+
+  const linkClass = ({ isActive }) =>
+    cn(
+      "label-mono transition-colors duration-200 hover:text-foreground",
+      isActive && "text-foreground"
+    );
+
   return (
-    <nav
+    <header
       className={cn(
-        "fixed w-full z-40 transition-all duration-300",
-        isScrolled ? "py-3 bg-background/80 backdrop-blur-md shadow-xs" : "py-5"
+        "fixed top-0 z-40 w-full transition-all duration-300",
+        isScrolled ? "bg-background/90 backdrop-blur-md border-b border-border" : "border-b border-transparent"
       )}
     >
-      <div className="container flex items-center justify-between">
-        <a
-          className="text-xl font-bold text-primary flex items-center"
-          href="#hero"
-        >
-          <img src={Logo} alt="Logo" width={100} />
-          {/* <span className="relative z-10">
-            <span className="text-glow text-foreground"> Sajan </span>{" "}
-            Portfolio
-          </span> */}
-        </a>
+      <nav className="container flex h-16 items-center justify-between md:h-20">
+        <Link to="/" className="flex items-center" onClick={() => setIsMenuOpen(false)}>
+          <img src={Logo} alt="Sajan Maharjan" className="h-8 w-auto md:h-9" />
+        </Link>
 
-        {/* desktop nav */}
-        <div className="hidden md:flex space-x-8">
-          {navItems.map((item, key) => (
-            <a
-              key={key}
-              href={item.href}
-              className="text-foreground/80 hover:text-primary transition-colors duration-300"
-            >
-              {item.name}
-            </a>
+        <div className="hidden items-center gap-10 md:flex">
+          {navItems.map((item) => (
+            <NavLink key={item.href} to={item.href} className={linkClass} end={item.href === "/"}>
+              <ScrambleText text={item.name} trigger="hover" duration={500} />
+            </NavLink>
           ))}
         </div>
 
-        {/* mobile nav */}
-
-        <button
-          onClick={() => setIsMenuOpen((prev) => !prev)}
-          className="md:hidden p-2 text-foreground z-50"
-          aria-label={isMenuOpen ? "Close Menu" : "Open Menu"}
-        >
-          {isMenuOpen ? <X size={24} /> : <Menu size={24} />}{" "}
-        </button>
-
-        <div
-          className={cn(
-            "fixed inset-0 bg-background/95 backdrop-blur-md z-40 flex flex-col items-center justify-center",
-            "transition-all duration-300 md:hidden",
-            isMenuOpen
-              ? "opacity-100 pointer-events-auto"
-              : "opacity-0 pointer-events-none"
-          )}
-        >
-          <div className="flex flex-col space-y-8 text-xl">
-            {navItems.map((item, key) => (
-              <a
-                key={key}
-                href={item.href}
-                className="text-foreground/80 hover:text-primary transition-colors duration-300"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                {item.name}
-              </a>
-            ))}
-          </div>
+        <div className="hidden items-center gap-2 md:flex">
+          <ThemeToggle />
+          <a href="/resume/" target="_blank" rel="noopener noreferrer" className="btn-outline">
+            Resume
+          </a>
         </div>
-      </div>
-    </nav>
-  );
-}
 
-export default Navbar
+        <div className="flex items-center gap-1 md:hidden">
+          <ThemeToggle />
+          <button
+            onClick={() => setIsMenuOpen((prev) => !prev)}
+            className="p-2 text-foreground"
+            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+          >
+            {isMenuOpen ? <X size={22} /> : <Menu size={22} />}
+          </button>
+        </div>
+      </nav>
+
+      <div
+        className={cn(
+          "fixed inset-0 top-16 z-30 flex flex-col items-center justify-center gap-8 bg-background md:hidden",
+          "transition-all duration-300",
+          isMenuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+        )}
+      >
+        {navItems.map((item) => (
+          <NavLink
+            key={item.href}
+            to={item.href}
+            end={item.href === "/"}
+            className={({ isActive }) =>
+              cn("font-display text-3xl uppercase", isActive ? "text-primary" : "text-foreground")
+            }
+            onClick={() => setIsMenuOpen(false)}
+          >
+            {item.name}
+          </NavLink>
+        ))}
+        <a
+          href="/cv.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn-outline"
+          onClick={() => setIsMenuOpen(false)}
+        >
+          Resume
+        </a>
+      </div>
+    </header>
+  );
+};
+
+export default Navbar;
