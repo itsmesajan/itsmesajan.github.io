@@ -1,0 +1,96 @@
+# Sajan Maharjan
+
+> Sajan Maharjan is a fullstack web developer and UI/UX & graphic designer in Lalitpur, Nepal, with 32 live projects for hotels, travel, shops and schools.
+
+## Contact
+- [Contact form](https://maharjan-sajan.com.np/contact/)
+- Email: itsmesajanmaharjan@gmail.com
+- Location: Sunakothi, Lalitpur, Nepal
+- [Résumé](https://maharjan-sajan.com.np/resume/)
+- [GitHub](https://github.com/itsmesajan)
+- [LinkedIn](https://www.linkedin.com/in/sajan-maharjan/)
+- [Instagram](https://www.instagram.com/itsmesajanmaharjan/)
+- [Facebook](https://www.facebook.com/sajan.maharjan.470725)
+
+## Experience
+- Full-Stack Developer & Designer, Longtail e-media, 2025 — Present: Maintain Next.js/TypeScript client sites for hospitality and education clients, build validated forms with reCAPTCHA, develop Laravel CMS websites and carry Figma designs through to production.
+- Graphic Designer, Longtail e-media, 2021 — 2025: Created visuals in Photoshop, Illustrator, XD, Lightroom, After Effects and DaVinci Resolve; designed UI/UX prototypes in Figma and Canva; delivered branding and motion graphics.
+
+## Education
+- Bachelor in Computer Applications, Mega National (Tribhuvan University), 2021 — 2026
+- +2 Science, Blue Bird (National Education Board), 2019 — 2021
+- SEE, Nava Suryodaya (National Education Board), 2019
+
+## Skills
+- Frontend & UI: React 19, Next.js (App Router, ISR), TypeScript, JavaScript (ES6+), Tailwind CSS, Bootstrap, GSAP / Framer Motion, react-hook-form, Figma
+- Backend & APIs: Node.js, Express.js, Route handlers & server actions, PHP / Laravel, REST API design, Zod validation, HMAC-signed webhooks, JWT / RBAC, n8n + Claude API
+- Databases & Caching: MySQL, PostgreSQL, MongoDB, Prisma, Tag-based revalidation, Snapshot fallbacks, Rate limiting
+- DevOps / Cloud / CI-CD: Git / GitHub, Docker Compose, GitHub Pages, cPanel / shared hosting, Vercel, Node test runner
+
+## Projects
+
+### Hotels and resorts
+- [Casa Deyra — apartment rentals](https://maharjan-sajan.com.np/work/casadeyra/): Furnished-apartment booking site with property search, map view, booking flow and a separate section for hosts, fed by a property-management API. Status: In development.
+- [Bloom Hospitality](https://maharjan-sajan.com.np/work/bloom-hospitality/): Marketing site for a hospitality training and audit consultancy. Staff edit everything in a headless CMS, including new pages and an under-construction mode. Status: Live.
+- [Manakamana Hillcrest Resort](https://maharjan-sajan.com.np/work/manakamana/): Resort website with rooms, events, blog and offers from a CMS, structured data for search engines, and a setup meant to be reused for the next property. Status: In development.
+- [Hotel Daaas Kathmandu](https://maharjan-sajan.com.np/work/daaas/): Website for a new 81-room four-star hotel in Balaju, online ahead of its opening: rooms, banquet halls, dining and wellness. Status: Live.
+- [Green Mansions Jungle Resort](https://maharjan-sajan.com.np/work/greenmansion/): Jungle resort site in Chitwan with rooms, packages, activities, dining and a large photo gallery. Status: In development.
+- [Hotel Superior Inn](https://maharjan-sajan.com.np/work/superiorinn/): Hotel website rebuilt over two design iterations, with content from a CMS and legacy URLs redirected. Status: In development.
+- [Boudha Vilasa Hotel](https://maharjan-sajan.com.np/work/bouddhavilasa/): Single-page boutique hotel site beside the Boudhanath Stupa with rooms, gallery and enquiry form. Status: Live.
+- [Riverbank Fun Park & Resort](https://maharjan-sajan.com.np/work/riverbank/): Chitwan fun park and resort: rooms, dining, event halls, offers and booking enquiries. Status: Live.
+- [Lumbini Palace Resort](https://maharjan-sajan.com.np/work/lumbinipalace/): Pondside luxury resort near Lumbini, built around large photography and a direct booking call to action. Status: Live.
+- [Bhotekoshi Beach Resort](https://maharjan-sajan.com.np/work/bhotekoshi/): Adventure resort on the Bhotekoshi river with rooms, activities, packages and booking enquiries. Status: Live.
+- [MA Hospitality Nepal](https://maharjan-sajan.com.np/work/mahospitality/): Group landing page linking the hotel, dining, coffee, wellness and entertainment brands. Status: Live.
+- [Royal Boutique Hotel](https://maharjan-sajan.com.np/work/royalboutique/): Boutique hotel site with room showcases, amenities and direct booking. Status: Live.
+- [Brichyalaya Hospitality](https://maharjan-sajan.com.np/work/brichyalaya/): Resort site built around aerial photography, rooms and booking enquiries. Status: Live.
+- [RJ Boutique Hotel](https://maharjan-sajan.com.np/work/rjboutique/): Himalayan eco-retreat with room listings, restaurant information and a booking flow. Status: Live.
+- [Atithi Group Nepal](https://maharjan-sajan.com.np/work/atithigroup/): Hospitality group site in Pokhara presenting its philosophy and properties. Status: Live.
+- [ACE Hotels Nepal](https://maharjan-sajan.com.np/work/acehotel/): Corporate site design for a hotel management company: services, portfolio and a colour palette study. Status: In development.
+- [Multi-vendor booking platform](https://maharjan-sajan.com.np/work/mayurstay/): White-label concept covering stays, tours, event halls, food and photography under one admin panel. Status: Prototype.
+
+### Travel
+- [Nepal Travels Online — UI design](https://maharjan-sajan.com.np/work/nepaltravels/): Design only. A flight booking site for a travel agency serving travellers from the USA and Canada: fare search, special deals, a fare request form and booking steps. Status: Live.
+- [Nepal Travel Holidays — UI design](https://maharjan-sajan.com.np/work/nepaltravelholidays/): Design only. The tour and trekking site of Nepal Travels: package search, group and custom trips, and a step-by-step booking guide. Status: Live.
+- [Know Nepal Amazing](https://maharjan-sajan.com.np/work/knownepal/): Travel portal on culture, festivals, hospitality and sightseeing across Nepal. Status: Live.
+- [Sherpa Adventure](https://maharjan-sajan.com.np/work/sherpa/): Trekking and tours site with packages and destination guides for Nepal, Bhutan and Tibet. Status: Live.
+- [Rojai — stays & tours booking](https://maharjan-sajan.com.np/work/rojai/): Front end for a booking marketplace: search, checkout, partner dashboard and super-admin panel. Status: Prototype.
+
+### E-commerce
+- [2Pangra — two-wheeler marketplace](https://maharjan-sajan.com.np/work/2pangra/): Buy, sell, exchange and rent motorbikes and scooters in Nepal, with a user dashboard (listings, offers, wishlist) and an admin back office for leads, CRM and catalogue data. Status: In development.
+- [Sulav Health — online pharmacy](https://maharjan-sajan.com.np/work/sulavhealth/): Storefront for a registered pharmacy: product search, cart, checkout, lab tests, doctors and a customer account. The order backend is not connected yet. Status: In development.
+- [The Nhu Designs](https://maharjan-sajan.com.np/work/nhudesigns/): Fashion brand site with gift ordering and bulk-order enquiries. Status: Live.
+- [Wonderful Gift From Nepal](https://maharjan-sajan.com.np/work/wonderfulgift/): Online store for handmade Nepali gifts with bulk orders and bundle offers. Status: Live.
+- [Jewelry E-commerce Site](https://maharjan-sajan.com.np/work/jewelry/): Storefront for showcasing and managing jewelry products. Status: Archived.
+- [Amazon Clone](https://maharjan-sajan.com.np/work/amazon-clone/): Storefront clone with authentication, Stripe checkout, cart and orders. Status: Live.
+
+### Restaurants and events
+- [Molly Restaurant & Bar](https://maharjan-sajan.com.np/work/mollynepal/): Restaurant, bar and events venue in Kathmandu with reservations, event enquiries and job applications. Status: Live.
+- [Roadhouse Rewards](https://maharjan-sajan.com.np/work/roadhouse/): Loyalty web app with member login and access to rewards. Status: Live.
+- [Amara Grand — event booking](https://maharjan-sajan.com.np/work/amara-events/): Hall and package booking flow with an admin view for a hotel events team. Status: Prototype.
+- [Haja Kitchen — food ordering](https://maharjan-sajan.com.np/work/haja-kitchen/): Menu, cart and checkout for a kitchen, with an admin view. Status: Prototype.
+
+### Education
+- [CG Hospitality Academy](https://maharjan-sajan.com.np/work/cg-academy/): Training-institute site with programmes, admissions, careers and document uploads, plus scroll-driven storytelling. Status: In development.
+- [Aksheswar Buddhist Art College](https://maharjan-sajan.com.np/work/aksheswar/): College site with programmes, faculty, gallery, events and a long multi-section application form. Status: In development.
+- [Apex Life School](https://maharjan-sajan.com.np/work/apexlife/): School website in Chabahil covering academics, facilities, news and admissions. Status: Live.
+- [Edmark College](https://maharjan-sajan.com.np/work/edmark/): College website covering programmes, admissions and campus life. Status: Live.
+- [Wisdom Academy](https://maharjan-sajan.com.np/work/wisdomacademy/): School website with programmes, facilities and admissions information. Status: Live.
+- [Success Academy Dhading](https://maharjan-sajan.com.np/work/successacademy/): +2 college website covering admissions, programmes and facilities. Status: Live.
+
+### Tools and apps
+- [Kurakani — AI hotel concierge](https://maharjan-sajan.com.np/work/kurakani/): A chat widget that answers hotel guests from the property's own information and hands over to staff when it is not sure. One dashboard runs many properties. Status: Live.
+- [DNH — domain & hosting dashboard](https://maharjan-sajan.com.np/work/dnh/): Internal dashboard for domain, hosting and cloud records with an AI assistant. Access is restricted to staff. Status: Live.
+- [Client factsheet wizard](https://maharjan-sajan.com.np/work/factsheet/): A step-by-step onboarding form that shows only the sections matching the services a client picks, with file uploads. The submit endpoint is not connected yet. Status: In development.
+- [Longtail Predictor — World Cup 2026](https://maharjan-sajan.com.np/work/fifa-predictor/): An office fun project: colleagues predict World Cup matches and climb a leaderboard, with reminder and result emails. Picks lock before kick-off and scoring runs when results are entered. Status: Live.
+- [BookGar — futsal court booking](https://maharjan-sajan.com.np/work/bookgar/): BCA 8th semester project. Players find futsal courts by city, check free time slots and book with eSewa or cash. Venue owners manage courts, bookings and offers, and admins run the platform. Status: Live.
+- [ResumeBuilder — ATS resume builder](https://maharjan-sajan.com.np/work/canvaresume/): BCA 6th semester project. Build a resume with a live preview, pick a template, check it against a job description, let AI reword the bullet points and download a PDF. Status: Live.
+- [10 JavaScript Projects](https://maharjan-sajan.com.np/work/js-projects/): Ten small apps built while learning the DOM: to-do list, weather, notes, drawing tool and more. Status: Live.
+- [Event Management System](https://maharjan-sajan.com.np/work/ems/): Event booking with an admin panel, built to practise full CRUD workflows. Status: Archived.
+
+### Organisations
+- [FPAN](https://maharjan-sajan.com.np/work/fpan/): NGO website presenting programmes and services with a content-managed backend. Status: Live.
+- [Stories of Nepal](https://maharjan-sajan.com.np/work/storiesofnepal/): Photography and narrative journalism archive with collections, contributor stories, donations and a community wall. Status: Live.
+- [Path of Spirit](https://maharjan-sajan.com.np/work/pathofspirit/): Site and participant portal for a mindfulness practice: programmes, lessons, reflections, bookings and payment screens, plus a logo guideline. Status: In development.
+
+## Graphic design
+- [Design gallery](https://maharjan-sajan.com.np/design/): 132 pieces across logos, social campaigns, print, photography and web design.
