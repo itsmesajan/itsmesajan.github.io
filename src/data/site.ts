@@ -6,7 +6,7 @@ export const SITE = {
   status: "Available for freelance · Built with Next.js + TypeScript",
   url: "https://maharjan-sajan.com.np",
   location: "Sunakothi, Lalitpur, Nepal",
-  email: "itsmesajanmaharjan@gmail.com",
+  email: "info@maharjan-sajan.com.np",
   phone: "+977 9803106162",
   phoneHref: "+9779803106162",
   resume: "https://maharjan-sajan.com.np/resume/", // separate repo, so the full address also works locally
